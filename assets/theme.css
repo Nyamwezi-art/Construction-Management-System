@@ -1,0 +1,28 @@
+body {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+.card {
+    background: #1e293b;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+}
+
+.table {
+    color: #e2e8f0;
+}
+
+.table thead {
+    background: #334155;
+}
+
+input, select {
+    background: #1e293b;
+    color: white;
+    border: 1px solid #334155;
+}
+
+.btn {
+    border-radius: 8px;
+}

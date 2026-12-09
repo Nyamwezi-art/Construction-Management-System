@@ -1,0 +1,13 @@
+@media(max-width:768px){
+table{
+font-size:12px;
+}
+
+input, select{
+font-size:12px;
+}
+
+button{
+font-size:14px;
+}
+}
