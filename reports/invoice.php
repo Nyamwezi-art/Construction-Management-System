@@ -22,6 +22,8 @@ WHERE si.sale_id=$id
 body { font-family: Arial; padding: 20px; }
 .box { width: 300px; border:1px solid #000; padding:15px; }
 </style>
+
+<link rel="stylesheet" href="../assets/css/app-theme.css">
 </head>
 
 <body>

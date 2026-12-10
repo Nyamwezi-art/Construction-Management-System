@@ -45,6 +45,8 @@ $profit = $income - ($cost + $expenses);
             border-radius: 12px;
         }
     </style>
+
+<link rel="stylesheet" href="../assets/css/app-theme.css">
 </head>
 
 <body class="container mt-5">

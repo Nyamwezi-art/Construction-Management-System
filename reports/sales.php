@@ -18,6 +18,8 @@ table { width:100%; border-collapse: collapse; }
 th,td { border:1px solid #000; padding:8px; }
 button { margin:10px; padding:10px; }
 </style>
+
+<link rel="stylesheet" href="../assets/css/app-theme.css">
 </head>
 
 <body>

@@ -38,6 +38,8 @@ $deliveries = $conn->query("
             border-radius: 10px;
         }
     </style>
+
+<link rel="stylesheet" href="../assets/css/app-theme.css">
 </head>
 
 <body class="container mt-4">

@@ -21,6 +21,8 @@ $items = $conn->query("
         body { font-family: Arial; padding: 20px; }
         .box { border:1px solid #000; padding:15px; width:300px; }
     </style>
+
+<link rel="stylesheet" href="../assets/css/app-theme.css">
 </head>
 
 <body>
